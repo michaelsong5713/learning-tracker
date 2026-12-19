@@ -9,10 +9,10 @@
 // Your data is protected by firestore.rules, not by hiding this file.
 // ─────────────────────────────────────────────────────────────────────────────
 export const firebaseConfig = {
-  apiKey: 'PASTE_API_KEY',
-  authDomain: 'PASTE_PROJECT_ID.firebaseapp.com',
-  projectId: 'PASTE_PROJECT_ID',
-  storageBucket: 'PASTE_PROJECT_ID.firebasestorage.app',
-  messagingSenderId: 'PASTE_SENDER_ID',
-  appId: 'PASTE_APP_ID',
+  apiKey: 'AIzaSyDRWFHdfD04PTgYKKNU3arkdpZmDQCpqKY',
+  authDomain: 'learning-tracker-615ab.firebaseapp.com',
+  projectId: 'learning-tracker-615ab',
+  storageBucket: 'learning-tracker-615ab.firebasestorage.app',
+  messagingSenderId: '758413769525',
+  appId: '1:758413769525:web:0fca0300b3ff955adbaa7c',
 };
