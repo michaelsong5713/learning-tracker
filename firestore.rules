@@ -12,7 +12,7 @@ service cloud.firestore {
   match /databases/{database}/documents {
 
     function ownerUids() {
-      return ['PASTE_YOUR_UID_HERE'];
+      return ['IWOUMo4Bw0UatbXMJY1wROrBZP72'];
     }
 
     function isOwner(uid) {
